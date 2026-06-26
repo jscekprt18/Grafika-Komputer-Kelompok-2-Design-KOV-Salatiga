@@ -1,0 +1,1 @@
+# Grafika-Komputer-Kelompok-2-Design-KOV-Salatiga
